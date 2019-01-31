@@ -10,7 +10,7 @@ Roee Aharoni<br>
 
 ### About
 
-This course intends to teach the basic of object-oriented programming, through programming in the Java programming language.
+This course intends to teach the basics of object-oriented programming, through programming in the Java programming language.
 
 ### Course Material
 Available [here](https://piazza.com/biu.ac.il/spring2019/oop/resources)
