@@ -1,0 +1,24 @@
+digraph {
+quit [label="Quit"] ;
+menu [label="Menu"] ;
+scores [label="High Scores"] ;
+game [label="Game"] ;
+gameOver [label="Game Over"] ;
+youWin [label="You Win"] ;
+pause [label="Pause" ]
+enterScores [label="High Score Dialog"] ;
+
+menu -> quit  [label="'q'" ];
+menu -> game  [label="'s'"] ;
+menu -> scores [label="'h'"]  ;
+scores -> menu [label="space"] ;
+game -> gameOver ;
+game -> youWin ;
+gameOver -> enterScores [label="space"];
+youWin -> enterScores [label="space"];
+enterScores -> scores;
+game -> pause [label="'p'"];
+pause -> game [label="space"];
+gameOver -> scores [label="space"];
+youWin -> scores [label="space"];
+}
