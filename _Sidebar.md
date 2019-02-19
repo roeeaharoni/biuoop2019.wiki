@@ -1,2 +1,2 @@
-* [piazza](https://piazza.com/biu.ac.il/spring2017/oop/resources)
-* [[Assignments]]
+* [piazza](https://piazza.com/biu.ac.il/spring2019/oop/resources)
+# * [[Assignments]]
