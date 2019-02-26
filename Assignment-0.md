@@ -1,6 +1,6 @@
 ## Install Java
 
-Install the Java Development Kit. ([JDK](http://docs.oracle.com/javase/7/docs/webnotes/install/))
+Install the Java Development Kit. ([JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html))
 Download the installation file from [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and run it.
 
 ## Make sure that your installation is working
