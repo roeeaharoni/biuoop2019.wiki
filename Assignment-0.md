@@ -3,6 +3,10 @@
 The goal of this assignment is to get you through the technical requirements of the assignments of this course.
 You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
 
+## Working Environment Guide
+
+We have prepared a [technical guide](https://docs.google.com/document/d/1fLAqWWa7ni83FEy5p4L1nuF2rQc2P_rKQxDB5_zO9M4/edit?usp=sharing) with general things you should probably know, especially when working from Windows. Have a look.
+
 ## Install Java
 
 Install the Java Development Kit. ([JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html))
