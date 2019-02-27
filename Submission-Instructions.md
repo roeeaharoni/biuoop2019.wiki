@@ -37,6 +37,24 @@ of the submitting student.
 
 Assuming we had assignment number 99, with two task: in task 1 your program was requested to print "Hello Task1", and in task 2 your program was requested to print "Hello Task2". Then the following file is a valid submission: [ass99.zip](data/ass99.zip)
 
+### Makefile template
+
+```
+# 300000000 
+# user-at-u2
+compile: bin
+	javac -cp src -d bin src/*.java
+
+run1:
+	java -cp bin Task1MainClass
+
+run2:
+	java -cp bin Task2MainClass
+
+bin:
+	mkdir bin
+```
+
 ### A note on build systems
 
 Note that `make` is not the preferred way to build java projects. We chose to use `make` because you are familiar with it from the intro course. The standard build tools for java are [ant](http://ant.apache.org/) and [maven](http://maven.apache.org/).
