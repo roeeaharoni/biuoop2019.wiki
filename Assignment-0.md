@@ -1,7 +1,7 @@
 ## Setup Assignment
 
 The goal of this assignment is to get you through the technical requirements of the assignments of this course.
-You will not be graded for this assignment. However, we strongly suggest you submit it, to verify you have all prerequisite and understand all submission instructions before you into "real" assignments.  
+You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
 
 ## Install Java
 
@@ -20,14 +20,14 @@ javac -version
 
 You should see output similar to:
 ```
-java version "1.7.0_51"
-Java(TM) SE Runtime Environment (build 1.7.0_51-b13)
-Java HotSpot(TM) Server VM (build 24.51-b03, mixed mode)
+java version "1.8.0_151"
+Java(TM) SE Runtime Environment (build 1.8.0_151-b12)
+Java HotSpot(TM) Server VM (build 25.151-b12, mixed mode)
 ```
 
 and
 ```
-javac 1.7.0_51
+javac 1.8.0_71
 ```
 
 ## Write, Compile and Run a simple program
