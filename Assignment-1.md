@@ -81,4 +81,4 @@ Please follow the general [[Submission Instructions]] for the course.
 
 Make sure your code follows the [[CodingStyle]].
 
-You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2017/oop/home)
+You may ask questions on [piazza](https://piazza.com/biu.ac.il/spring2019/oop/home)
