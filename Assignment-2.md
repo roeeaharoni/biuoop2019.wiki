@@ -381,6 +381,30 @@ Your final submission should include (at least) the following classes, with at l
 * MultipleBouncingBallsAnimation
 * MultipleFramesBouncingBallsAnimation
 
-Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3`, `run3.4` as described above.
+Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3`, `run3.4` as described above. It should look something like:
+
+```
+compile: bin
+	javac -cp biuoop-1.4.jar:src -d bin src/*.java 
+
+run2:
+	java -cp biuoop-1.4.jar:bin AbstractArtDrawing
+
+run3.1:
+	java -cp biuoop-1.4.jar:bin BallsTest1 
+
+run3.2:
+	java -cp biuoop-1.4.jar:bin BouncingBallAnimation 
+
+run3.3:
+	java -cp biuoop-1.4.jar:bin MultipleBouncingBallsAnimation 
+
+run3.4:
+	java -cp biuoop-1.4.jar:bin MultipleFramesBouncingBallsAnimation 
+
+bin:
+	mkdir bin
+```
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as the makefile.
+
