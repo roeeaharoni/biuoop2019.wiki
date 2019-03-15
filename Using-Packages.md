@@ -5,7 +5,7 @@ Java code is organized into **packages**. We will learn more about packages late
 
 For now, however, note that java classes may have long names, for example, there are classes named `java.awt.Color` and `java.util.Random`.
 
-You can use these long names:
+You can use these long names (a.k.a the class' fully-qualified name):
 ```java
 
 public class Example {
