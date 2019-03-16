@@ -19,7 +19,7 @@ Now, the fully-qualified name of a class includes its package full name, e.g. `g
 
 ### `.java` files or `.class` files?
 
-The above-mentioned directory hierarchy requirement for Java packages applies both for your source code files (`.java`) and for your bytecode files (`.class`). The Java compiler, which reads and translates `.java` files, expects this correspondence between the directory hierarchy and the package names in order to find the code for the classes you are using; and same is true for the Java Runtime Environment (JRE) - the program running your bytecode - which reads and executes `.class` files.
+The above-mentioned directory hierarchy requirement for Java packages holds both for your source code files (`.java`) and for your bytecode files (`.class`). The Java compiler, which reads and translates `.java` files, expects this correspondence between the directory hierarchy and the package names in order to find the code for the classes you are using; and same is true for the Java Runtime Environment (JRE) - the program running your bytecode - which reads and executes `.class` files.
 
 There are two conventional ways of achieving the same directory hierarchy for `.java` and `.class` files. One option is to place the bytecode for each class within the same directory as its source code. The second option is to have two directories - typically `src` for source code and `bin` for bytecode - which both correspond to the same hierachy. 
 
