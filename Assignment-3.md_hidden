@@ -175,6 +175,26 @@ public class CollisionInfo {
 }
 ```
 
+Since the GameEnvironment class has an addCollidable method, a simple array is not a good choice for storing the collidables. 
+Instead, we need some construction similar to an array, that can also be extended. 
+For this we will use an ArrayList. An ArrayList is an example of a Collection - in the next recitation we will cover
+Collections in Java, and explain a lot more, including the details of the syntax we now ask you to use as given.  
+Create your ArrayList of collidables like this:
+```java
+List<Collidable> collidables = new ArrayList<Collidable>();
+```
+Add a new collidable, c, to the collidables list using:
+```java
+collidables.add(c);
+```
+You can traverse the elements (collidables in our case) in your list using a for-each loop like the following:
+```java
+...
+for (Collidable c : collidables)
+    r=c.getCollisionRectangle();
+	...
+```
+
 Finally, the Ball object should change such that its movement will be guided by
 the obstacles in the game environment:
 
@@ -249,6 +269,9 @@ public class SpriteCollection {
    public void drawAllOn(DrawSurface d);
 }
 ```
+
+Please notice: the SpriteCollection class supports the addition of new sprites. 
+Does it make sense then to store the sprites in a simple array? What else can you use?
 
 Ok, so we have a collection of sprites. Where will it live?
 We will create a `Game` class that will hold the sprites and
