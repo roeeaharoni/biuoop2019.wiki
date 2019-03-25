@@ -93,7 +93,8 @@ class Rectangle {
    public Point getUpperLeft();
 }
 ```
-In the intersectionPoints method you need to return a List. We will cover Lists in the next recitation, for now please see further explanation after the definition of CollisionInfo class below. 
+In the intersectionPoints method you need to return a List. We will cover Lists in the next recitation. For now please see further explanation after the definition of CollisionInfo class below. 
+
 In addition, add the following method to `Line`:
 
 ```java
