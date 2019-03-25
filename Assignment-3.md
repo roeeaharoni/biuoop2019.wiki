@@ -93,7 +93,7 @@ class Rectangle {
    public Point getUpperLeft();
 }
 ```
-
+In the intersectionPoints method you need to return a List. We will cover Lists in the next recitation, for now please see further explanation after the definition of CollisionInfo class below. 
 In addition, add the following method to `Line`:
 
 ```java
@@ -183,6 +183,7 @@ Create your ArrayList of collidables like this:
 ```java
 List<Collidable> collidables = new ArrayList<Collidable>();
 ```
+This defines collidables to be a reference to a List whose elements are of type Collidable. A List is an interface, and one of the classes implementing it is ArrayList. We create a new ArrayList whose elements type is also Collidable (as they should, to match collidables type), and make collidables point to it. 
 Add a new collidable, c, to the collidables list using:
 ```java
 collidables.add(c);
