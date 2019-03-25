@@ -185,6 +185,7 @@ Create your ArrayList of collidables like this:
 List<Collidable> collidables = new ArrayList<Collidable>();
 ```
 This defines collidables to be a reference to a List whose elements are of type Collidable. A List is an interface, and one of the classes implementing it is ArrayList. We create a new ArrayList whose elements type is also Collidable (as they should, to match collidables type), and make collidables point to it. 
+
 Add a new collidable, c, to the collidables list using:
 ```java
 collidables.add(c);
