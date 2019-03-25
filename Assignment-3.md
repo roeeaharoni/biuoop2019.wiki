@@ -83,7 +83,7 @@ class Rectangle {
 
    // Return a (possibly empty) List of intersection points
    // with the specified line.
-   public java.util.List intersectionPoints(Line line);
+   public java.util.List<Point> intersectionPoints(Line line);
 
    // Return the width and height of the rectangle
    public double getWidth();
