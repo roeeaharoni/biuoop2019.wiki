@@ -8,8 +8,6 @@ In this assignment we are back to working on the Arkanoid game.
 
 We will continue where we left of on [Assignment 3](Assignment-3), so please re-read that assignment (and your code for it) if you are not sure about the details.
 
-As in the previous assignments, the size of the screen should be `800 x 600`.
-
 We will be adding the following capabilities:
 
 * Removing blocks when they are hit.
