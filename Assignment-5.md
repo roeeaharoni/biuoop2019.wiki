@@ -328,7 +328,7 @@ You should create a new Makefile target called `jar` that will produce a jar fil
 We suggest that you begin by figuring out the command for producing a "regaular" jar file (not self executing).  That is, producing a jar file that can be run like this:
 
 ```
-java -cp biuoop-1.4.jar:ass5game.jar Ass6Game
+java -cp biuoop-1.4.jar:ass5game.jar Ass5Game
 ```
 (notice how all the classes are inside the .jar files, but we tell the java command which class to run.)
 
