@@ -1,4 +1,4 @@
-Due date: June 4th, 2017. 23:59.
+Due date: May 15th, 2019. 23:59.
 
 # Block Removal, Lives and Scores
 
