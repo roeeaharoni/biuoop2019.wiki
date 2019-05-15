@@ -414,7 +414,7 @@ java Ass6Game 1 3 2 1 9 1 bla 3 4 3
 ```
 will run a game with the levels 1, 3, 2, 1, 1, 3, 4, 3.
 
-Your game should behave similarly to the following example: [ass6example.jar](ass5/ass5example.jar). In order to run the example, download it to your computer, and then type (at the console) `java -jar ass6example.jar`.
+Your game should behave similarly to the following example: [ass6example.jar](ass6/ass6example.jar). In order to run the example, download it to your computer, and then type (at the console) `java -jar ass6example.jar`.
 
 Start the game with 7 lives.
 
