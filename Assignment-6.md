@@ -261,7 +261,7 @@ public interface LevelInformation {
    // The Blocks that make up this level, each block contains
    // its size, color and location.
    List<Block> blocks();
-   // Number of levels that should be removed
+   // Number of blocks that should be removed
    // before the level is considered to be "cleared".
    // This number should be <= blocks.size();
    int numberOfBlocksToRemove();
