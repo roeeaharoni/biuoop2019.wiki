@@ -6,7 +6,7 @@ Due date: May 29th, 2019. 23:59.
 
 In this shorter assignment, we will continue to extend the Arkanoid game.
 
-As in the previous assignments, the size of the screen should be `800 x 600`.
+For consistency reasons, we recommend using `800 x 600` as the size of the screen. However, this is not mandatory (as long as your size is reasonable).
 
 We will be adding the following capabilities:
 
