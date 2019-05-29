@@ -1,4 +1,4 @@
-Due date: May 29th, 2019. 23:59.
+Due date (updated): June 2nd, 2019. 23:59.
 
 # New Screens and Multiple Levels
 
@@ -6,7 +6,7 @@ Due date: May 29th, 2019. 23:59.
 
 In this shorter assignment, we will continue to extend the Arkanoid game.
 
-As in the previous assignments, the size of the screen should be `800 x 600`.
+For consistency reasons, we recommend using `800 x 600` as the size of the screen. However, this is not mandatory (as long as your size is reasonable).
 
 We will be adding the following capabilities:
 
@@ -261,7 +261,7 @@ public interface LevelInformation {
    // The Blocks that make up this level, each block contains
    // its size, color and location.
    List<Block> blocks();
-   // Number of levels that should be removed
+   // Number of blocks that should be removed
    // before the level is considered to be "cleared".
    // This number should be <= blocks.size();
    int numberOfBlocksToRemove();
@@ -347,7 +347,7 @@ Add the needed code in order to support this feature.
 
 ## Part 3.5: Further re-organization
 
-We now have several `Animation` implementations that wait for a key press: the `Game Over` screen, the `You Win` screen and the `Pause` screen.  (You will also add a `High Scores` throughout your next assignment.)  It This is a good opportunity to remove some duplicate code, as well as to practice **object composition** and the **decorator pattern**.
+We now have several `Animation` implementations that wait for a key press: the `Game Over` screen, the `You Win` screen and the `Pause` screen (You will also add a `High Scores` throughout your next assignment).  This is a good opportunity to remove some duplicate code, as well as to practice **object composition** and the **decorator pattern**.
 
 We will extract the "waiting-for-key-press" behavior away from the different screens, and into a `KeyPressStoppableAnimation` decorator-class that will wrap an existing animation and add a "waiting-for-key" behavior to it.
 
@@ -414,7 +414,7 @@ java Ass6Game 1 3 2 1 9 1 bla 3 4 3
 ```
 will run a game with the levels 1, 3, 2, 1, 1, 3, 4, 3.
 
-Your game should behave similarly to the following example: [ass6example.jar](ass5/ass5example.jar). In order to run the example, download it to your computer, and then type (at the console) `java -jar ass6example.jar`.
+Your game should behave similarly to the following example: [ass6example.jar](ass6/ass6example.jar). In order to run the example, download it to your computer, and then type (at the console) `java -jar ass6example.jar`.
 
 Start the game with 7 lives.
 
