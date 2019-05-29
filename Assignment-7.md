@@ -488,7 +488,7 @@ public class ColorsParser {
 
 ### Integrating the levels into the game
 
-Change your main program so that it reads the levels information from a file whose name is specified as a command-line parameter (The file should also be relative to the `class-path` as described in the [[Levels Specification Files Format]] section).
+Change your main program so that it reads the levels information from a file whose name is specified as a command-line parameter (The file should also be relative to the `class-path` as described in the [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format) section).
 
 ## Part 5: Different Level-Sets
 
@@ -551,7 +551,7 @@ You already saw how to create an executable `.jar` file in Assignment 5.
 
 This time, though, there is an extra catch, as your code needs to read files such as the level definitions and background images, and these files should also be bundled inside the `.jar` file.
 How do we read a file that is not on disk but inside the `.jar` file? Luckily, Java provides a mechanism
-for accessing such files (called "resources") as streams. This is explained in the end of the [[Levels Specification Files Format]] Page. Make sure your game works as expected also when run with a directory containing only your created `.jar` file and the `biuoop` jar file.
+for accessing such files (called "resources") as streams. This is explained in the end of the [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format) Page. Make sure your game works as expected also when run with a directory containing only your created `.jar` file and the `biuoop` jar file.
 
 ## What to submit
 
