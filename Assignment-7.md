@@ -374,9 +374,9 @@ The level specification format consists of two different file types `levels defi
 
 * The `levels definitions` format specifies a list of levels.  Each level contains information such as paddle size, level name, and blocks layout. The specification of the block layout refers to the block types defined in a `block definitions` file.
 
-For the complete specification read: [[Levels Specification Files Format]]
+For the complete specification read: [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-example)
 
-You can also look at the [[Level Specification examples]].
+You can also look at the [[Level Specification examples]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format).
 
 ### Reading the files:
 
