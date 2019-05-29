@@ -347,7 +347,7 @@ Add the needed code in order to support this feature.
 
 ## Part 3.5: Further re-organization
 
-We now have several `Animation` implementations that wait for a key press: the `Game Over` screen, the `You Win` screen and the `Pause` screen.  (You will also add a `High Scores` throughout your next assignment.)  It This is a good opportunity to remove some duplicate code, as well as to practice **object composition** and the **decorator pattern**.
+We now have several `Animation` implementations that wait for a key press: the `Game Over` screen, the `You Win` screen and the `Pause` screen (You will also add a `High Scores` throughout your next assignment).  This is a good opportunity to remove some duplicate code, as well as to practice **object composition** and the **decorator pattern**.
 
 We will extract the "waiting-for-key-press" behavior away from the different screens, and into a `KeyPressStoppableAnimation` decorator-class that will wrap an existing animation and add a "waiting-for-key" behavior to it.
 
