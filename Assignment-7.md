@@ -13,22 +13,7 @@ We will be saving the high-scores of players across different games.  This means
 
 Finally, in this assignment you will also create an executable jar file, that will contain your compiled code as well as the resources needed for it to run. We provide you with an example jar file: [ass7example.jar](ass7/ass7example.jar). In order to run the example, download it to your computer, and then type (at the console) `java -jar ass7example.jar`.
 
-## Part 1: Speed Control
-
-We said that changes are going to happen, so here is one. Hopefully, your code is well organized, so this change will be relatively easy to accommodate.  
-
-A requirement change: currently, the game's speed is tied to the frame-rate (the number of frames shown per second) -- a higher frame-rate means a faster game. We want to decouple the two, so that we will have the same speed regardless of the computers we run on, or the frame-rate we choose.  We want the game to
-stay at the same speed no matter which frame-rate value we pass to the AnimationRunner.  
-
-This requirement entails the following changes to the code:
-
-* The `timePassed` method of the `Sprite` interface and the `doOneFrame` method of `Animation` will receive an additional parameter: `double dt`. It specifies the amount of seconds passed since the last call, as we will be dealing with speeds that show many frames per second, each invocation will result in a small value for `dt`. For example, in case we set `60` frames per second the `dt` value will be `1/60`.
-
-* The pixel-change in the moving objects (ball and paddle) will now take into account both their speed and the amount of time change: `dt*paddleSpeed`, `dt*ballSpeed`.  This means the speed is no longer an absolute number ("move x pixels each turn"), but is instead specified relative to the time ("move x pixels per 1 second").
-
-Change the code in accordance to this requirement and set the `frame-rate` to **60**.
-
-## Part 2: Keeping Scores
+## Part 1: Keeping Scores
 
 We would like to present players with the scores-history of previous games.
 For this, we need a table to store the historic high scores. This will be represented in a class called `HighScoresTable`, which will manage a table of `size` high-scores. The class should include at least the methods specified below.  It will probably be beneficial to use some of Java's collection classes for the internal implementation of `HighScoresTable`.
@@ -123,7 +108,7 @@ System.out.println(name);
 ```
 
 
-## Part 3: Opening Menu
+## Part 2: Opening Menu
 
 Currently, we need to wait until the game is over just to see the high-scores.
 What will we do if we just want to brag to our friends with our highest score achievement?
@@ -349,7 +334,7 @@ The player is presented with an opening menu, from which he can choose to play a
 
 To easily quit the game, you will want to read about: [System.exit()](http://docs.oracle.com/javase/7/docs/api/java/lang/System.html#exit(int)).
 
-## Part 4: Levels IO
+## Part 3: Levels IO
 
 In the previous assignment, we introduced the `LevelInformation` interface for defining the
 layout and behavior of each level, and the given levels were implemented in code: adding a new level to the game meant writing the code for the new level and re-compiling the game.
@@ -374,9 +359,9 @@ The level specification format consists of two different file types `levels defi
 
 * The `levels definitions` format specifies a list of levels.  Each level contains information such as paddle size, level name, and blocks layout. The specification of the block layout refers to the block types defined in a `block definitions` file.
 
-For the complete specification read: [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format)
+For the complete specification read: [[Levels Specification Files Format]]
 
-You can also look at the [[Level Specification examples]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-example).
+You can also look at the [[Level Specification examples]].
 
 ### Reading the files:
 
@@ -488,9 +473,9 @@ public class ColorsParser {
 
 ### Integrating the levels into the game
 
-Change your main program so that it reads the levels information from a file whose name is specified as a command-line parameter (The file should also be relative to the `class-path` as described in the [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format) section).
+Change your main program so that it reads the levels information from a file whose name is specified as a command-line parameter (The file should also be relative to the `class-path` as described in the [[Levels Specification Files Format]] section).
 
-## Part 5: Different Level-Sets
+## Part 4: Different Level-Sets
 
 Now that we can read the levels information from file, we can easily provide the player with the option to select a **level-set** when the game starts. After selecting the "Play Game" option in the main menu, the user will be shown another menu, in which he will be asked to select a level-set (for example "Easy" and "Hard"). After this selection, he will then proceed to play a game based on the levels defined for the set.
 
@@ -537,7 +522,7 @@ When run without parameters, your program should read a default level-sets file,
 
 The location of the default level-sets file should be hard-coded in your code, and be _relative to the classpath_.
 
-## Part 6: Deployment -- creating an executable .jar file.
+## Part 5: Deployment -- creating an executable .jar file.
 
 We want the ability to distribute the game as a single self containing unit, so your goal is to create a _self-executing jar_ containing everything you need for the game (except the `biuoop-1.4.jar`).
 
@@ -551,7 +536,7 @@ You already saw how to create an executable `.jar` file in Assignment 5.
 
 This time, though, there is an extra catch, as your code needs to read files such as the level definitions and background images, and these files should also be bundled inside the `.jar` file.
 How do we read a file that is not on disk but inside the `.jar` file? Luckily, Java provides a mechanism
-for accessing such files (called "resources") as streams. This is explained in the end of the [[Levels Specification Files Format]](https://github.com/roeeaharoni/biuoop2019/wiki/Level-Specification-Files-Format) Page. Make sure your game works as expected also when run with a directory containing only your created `.jar` file and the `biuoop` jar file.
+for accessing such files (called "resources") as streams. This is explained in the end of the [[Levels Specification Files Format]] Page. Make sure your game works as expected also when run with a directory containing only your created `.jar` file and the `biuoop` jar file.
 
 ## What to submit
 
@@ -561,7 +546,7 @@ Your `compile` target should compile all the classes.
 
 Your single `run` target should run the main in the `Ass7Game` class (without parameters).
 
-Your `jar` target should produce a file called `ass7game.jar` as specified in **Part 6**. We should be able to run your `.jar` file using the command:
+Your `jar` target should produce a file called `ass7game.jar` as specified in **Part 5**. We should be able to run your `.jar` file using the command:
 
 ```
 java -jar ass7game.jar
